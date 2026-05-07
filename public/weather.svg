@@ -1,0 +1,32 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sunGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FF9800"/>
+    </linearGradient>
+
+    <linearGradient id="cloudGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sun -->
+  <circle cx="70" cy="70" r="35" fill="url(#sunGradient)"/>
+
+  <!-- Sun Rays -->
+  <g stroke="#FFD54F" stroke-width="6" stroke-linecap="round">
+    <line x1="70" y1="15" x2="70" y2="0"/>
+    <line x1="70" y1="140" x2="70" y2="155"/>
+    <line x1="15" y1="70" x2="0" y2="70"/>
+    <line x1="140" y1="70" x2="155" y2="70"/>
+    <line x1="30" y1="30" x2="18" y2="18"/>
+    <line x1="110" y1="110" x2="122" y2="122"/>
+    <line x1="30" y1="110" x2="18" y2="122"/>
+    <line x1="110" y1="30" x2="122" y2="18"/>
+  </g>
+
+  <!-- Cloud -->
+  <path d="M130 140C150 140 165 126 165 108C165 90 150 76 130 76C126 76 122 77 118 78C112 62 97 50 80 50C57 50 38 67 38 88C38 89 38 91 39 92C22 97 10 111 10 127C10 147 28 162 50 162H130C130 162 130 162 130 162Z"
+        fill="url(#cloudGradient)"/>
+</svg>
